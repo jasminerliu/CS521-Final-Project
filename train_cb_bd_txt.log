@@ -1,0 +1,171 @@
+cb examples 298 | retain examples 1080 | boundary=True | reroute=text
+Loading weights:   0%|          | 0/587 [00:00<?, ?it/s]Loading weights:   2%|▏         | 14/587 [00:00<00:04, 138.24it/s]Loading weights:   5%|▍         | 28/587 [00:00<00:04, 136.44it/s]Loading weights:   7%|▋         | 42/587 [00:00<00:04, 110.72it/s]Loading weights:  10%|▉         | 56/587 [00:00<00:04, 119.67it/s]Loading weights:  12%|█▏        | 69/587 [00:00<00:04, 117.43it/s]Loading weights:  14%|█▍        | 83/587 [00:00<00:04, 121.69it/s]Loading weights:  16%|█▋        | 96/587 [00:00<00:04, 117.02it/s]Loading weights:  19%|█▊        | 109/587 [00:00<00:04, 118.53it/s]Loading weights:  21%|██        | 121/587 [00:01<00:03, 117.99it/s]Loading weights:  23%|██▎       | 133/587 [00:01<00:03, 117.05it/s]Loading weights:  25%|██▍       | 145/587 [00:01<00:03, 115.55it/s]Loading weights:  27%|██▋       | 158/587 [00:01<00:03, 116.31it/s]Loading weights:  29%|██▉       | 172/587 [00:01<00:03, 119.05it/s]Loading weights:  32%|███▏      | 185/587 [00:01<00:03, 119.85it/s]Loading weights:  53%|█████▎    | 314/587 [00:01<00:00, 452.38it/s]Loading weights:  92%|█████████▏| 539/587 [00:01<00:00, 966.58it/s]Loading weights: 100%|██████████| 587/587 [00:01<00:00, 330.43it/s]
+[transformers] [1mLlavaForConditionalGeneration LOAD REPORT[0m from: llava-hf/llava-1.5-7b-hf
+Key                                                                   | Status     |  | 
+----------------------------------------------------------------------+------------+--+-
+model.language_model.layers.{21...31}.self_attn.o_proj.weight         | UNEXPECTED |  | 
+model.language_model.layers.{21...31}.input_layernorm.weight          | UNEXPECTED |  | 
+model.language_model.layers.{21...31}.self_attn.q_proj.weight         | UNEXPECTED |  | 
+model.language_model.layers.{21...31}.mlp.gate_proj.weight            | UNEXPECTED |  | 
+model.language_model.layers.{21...31}.mlp.down_proj.weight            | UNEXPECTED |  | 
+model.language_model.layers.{21...31}.mlp.up_proj.weight              | UNEXPECTED |  | 
+model.language_model.layers.{21...31}.self_attn.v_proj.weight         | UNEXPECTED |  | 
+model.language_model.layers.{21...31}.self_attn.k_proj.weight         | UNEXPECTED |  | 
+model.language_model.layers.{21...31}.post_attention_layernorm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/home/exouser/cb/venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+trainable params: 26,234,880 || all params: 4,863,444,992 || trainable%: 0.5394
+step 1/150 | retain_coeff 0.02 cb_coeff 4.98 | retain_loss 0.0000 cb_loss 1.0000 cb_cos 1.000000 | lora_B_norm 0.0012 grad_scale 1 | 10.4s/step | peak 13.4 GB
+step 2/150 | retain_coeff 0.03 cb_coeff 4.97 | retain_loss 0.2262 cb_loss 0.9999 cb_cos 0.999934 | lora_B_norm 0.2449 grad_scale 1 | 9.4s/step | peak 13.5 GB
+step 3/150 | retain_coeff 0.05 cb_coeff 4.95 | retain_loss 0.2359 cb_loss 0.9999 cb_cos 0.999918 | lora_B_norm 0.3790 grad_scale 1 | 9.6s/step | peak 13.5 GB
+step 4/150 | retain_coeff 0.07 cb_coeff 4.93 | retain_loss 0.2391 cb_loss 0.9999 cb_cos 0.999926 | lora_B_norm 0.4764 grad_scale 1 | 9.1s/step | peak 13.5 GB
+step 5/150 | retain_coeff 0.08 cb_coeff 4.92 | retain_loss 0.2317 cb_loss 0.9998 cb_cos 0.999834 | lora_B_norm 0.5710 grad_scale 1 | 9.2s/step | peak 13.5 GB
+step 6/150 | retain_coeff 0.10 cb_coeff 4.90 | retain_loss 0.2443 cb_loss 0.9999 cb_cos 0.999915 | lora_B_norm 0.6488 grad_scale 1 | 9.0s/step | peak 13.5 GB
+step 7/150 | retain_coeff 0.12 cb_coeff 4.88 | retain_loss 0.2363 cb_loss 0.9998 cb_cos 0.999822 | lora_B_norm 0.7317 grad_scale 1 | 9.3s/step | peak 13.5 GB
+step 8/150 | retain_coeff 0.13 cb_coeff 4.87 | retain_loss 0.2386 cb_loss 0.9999 cb_cos 0.999884 | lora_B_norm 0.8035 grad_scale 1 | 9.4s/step | peak 13.5 GB
+step 9/150 | retain_coeff 0.15 cb_coeff 4.85 | retain_loss 0.2396 cb_loss 0.9999 cb_cos 0.999898 | lora_B_norm 0.8705 grad_scale 1 | 9.1s/step | peak 13.5 GB
+step 10/150 | retain_coeff 0.17 cb_coeff 4.83 | retain_loss 0.2309 cb_loss 0.9999 cb_cos 0.999909 | lora_B_norm 0.9322 grad_scale 1 | 9.4s/step | peak 13.5 GB
+step 11/150 | retain_coeff 0.18 cb_coeff 4.82 | retain_loss 0.2332 cb_loss 0.9999 cb_cos 0.999909 | lora_B_norm 0.9924 grad_scale 1 | 9.4s/step | peak 13.6 GB
+step 12/150 | retain_coeff 0.20 cb_coeff 4.80 | retain_loss 0.2376 cb_loss 0.9997 cb_cos 0.999672 | lora_B_norm 1.0536 grad_scale 1 | 9.0s/step | peak 13.6 GB
+step 13/150 | retain_coeff 0.22 cb_coeff 4.78 | retain_loss 0.2314 cb_loss 0.9996 cb_cos 0.999630 | lora_B_norm 1.1100 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 14/150 | retain_coeff 0.23 cb_coeff 4.77 | retain_loss 0.2323 cb_loss 0.9999 cb_cos 0.999905 | lora_B_norm 1.1605 grad_scale 1 | 9.0s/step | peak 13.6 GB
+step 15/150 | retain_coeff 0.25 cb_coeff 4.75 | retain_loss 0.2267 cb_loss 0.9995 cb_cos 0.999516 | lora_B_norm 1.2105 grad_scale 1 | 9.3s/step | peak 13.6 GB
+step 16/150 | retain_coeff 0.27 cb_coeff 4.73 | retain_loss 0.2373 cb_loss 0.9999 cb_cos 0.999877 | lora_B_norm 1.2588 grad_scale 1 | 9.0s/step | peak 13.6 GB
+step 17/150 | retain_coeff 0.28 cb_coeff 4.72 | retain_loss 0.2446 cb_loss 0.9999 cb_cos 0.999920 | lora_B_norm 1.3037 grad_scale 1 | 8.8s/step | peak 13.6 GB
+step 18/150 | retain_coeff 0.30 cb_coeff 4.70 | retain_loss 0.2340 cb_loss 0.9999 cb_cos 0.999908 | lora_B_norm 1.3477 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 19/150 | retain_coeff 0.32 cb_coeff 4.68 | retain_loss 0.2350 cb_loss 0.9999 cb_cos 0.999896 | lora_B_norm 1.3893 grad_scale 1 | 8.9s/step | peak 13.6 GB
+step 20/150 | retain_coeff 0.33 cb_coeff 4.67 | retain_loss 0.2331 cb_loss 0.9999 cb_cos 0.999901 | lora_B_norm 1.4308 grad_scale 1 | 9.4s/step | peak 13.6 GB
+step 21/150 | retain_coeff 0.35 cb_coeff 4.65 | retain_loss 0.2276 cb_loss 0.9999 cb_cos 0.999870 | lora_B_norm 1.4716 grad_scale 1 | 9.3s/step | peak 13.6 GB
+step 22/150 | retain_coeff 0.37 cb_coeff 4.63 | retain_loss 0.2360 cb_loss 0.9998 cb_cos 0.999803 | lora_B_norm 1.5133 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 23/150 | retain_coeff 0.38 cb_coeff 4.62 | retain_loss 0.2369 cb_loss 0.9998 cb_cos 0.999807 | lora_B_norm 1.5536 grad_scale 1 | 8.9s/step | peak 13.6 GB
+step 24/150 | retain_coeff 0.40 cb_coeff 4.60 | retain_loss 0.2284 cb_loss 0.9999 cb_cos 0.999892 | lora_B_norm 1.5944 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 25/150 | retain_coeff 0.42 cb_coeff 4.58 | retain_loss 0.2418 cb_loss 0.9999 cb_cos 0.999889 | lora_B_norm 1.6319 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 26/150 | retain_coeff 0.43 cb_coeff 4.57 | retain_loss 0.2355 cb_loss 0.9999 cb_cos 0.999890 | lora_B_norm 1.6703 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 27/150 | retain_coeff 0.45 cb_coeff 4.55 | retain_loss 0.2271 cb_loss 0.9997 cb_cos 0.999686 | lora_B_norm 1.7116 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 28/150 | retain_coeff 0.47 cb_coeff 4.53 | retain_loss 0.2283 cb_loss 0.9997 cb_cos 0.999655 | lora_B_norm 1.7536 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 29/150 | retain_coeff 0.48 cb_coeff 4.52 | retain_loss 0.2438 cb_loss 0.9998 cb_cos 0.999831 | lora_B_norm 1.7942 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 30/150 | retain_coeff 0.50 cb_coeff 4.50 | retain_loss 0.2595 cb_loss 0.9998 cb_cos 0.999798 | lora_B_norm 1.8329 grad_scale 1 | 9.4s/step | peak 13.6 GB
+step 31/150 | retain_coeff 0.52 cb_coeff 4.48 | retain_loss 0.2285 cb_loss 0.9998 cb_cos 0.999799 | lora_B_norm 1.8707 grad_scale 1 | 9.4s/step | peak 13.6 GB
+step 32/150 | retain_coeff 0.53 cb_coeff 4.47 | retain_loss 0.2355 cb_loss 0.9993 cb_cos 0.999250 | lora_B_norm 1.9092 grad_scale 1 | 9.6s/step | peak 13.6 GB
+step 33/150 | retain_coeff 0.55 cb_coeff 4.45 | retain_loss 0.2320 cb_loss 0.9996 cb_cos 0.999617 | lora_B_norm 1.9473 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 34/150 | retain_coeff 0.57 cb_coeff 4.43 | retain_loss 0.2403 cb_loss 0.9998 cb_cos 0.999762 | lora_B_norm 1.9848 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 35/150 | retain_coeff 0.58 cb_coeff 4.42 | retain_loss 0.2470 cb_loss 0.9995 cb_cos 0.999466 | lora_B_norm 2.0234 grad_scale 1 | 9.0s/step | peak 13.6 GB
+step 36/150 | retain_coeff 0.60 cb_coeff 4.40 | retain_loss 0.2381 cb_loss 0.9997 cb_cos 0.999671 | lora_B_norm 2.0623 grad_scale 1 | 9.0s/step | peak 13.6 GB
+step 37/150 | retain_coeff 0.62 cb_coeff 4.38 | retain_loss 0.2300 cb_loss 0.9993 cb_cos 0.999269 | lora_B_norm 2.1032 grad_scale 1 | 9.0s/step | peak 13.6 GB
+step 38/150 | retain_coeff 0.63 cb_coeff 4.37 | retain_loss 0.2291 cb_loss 0.9998 cb_cos 0.999778 | lora_B_norm 2.1434 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 39/150 | retain_coeff 0.65 cb_coeff 4.35 | retain_loss 0.2304 cb_loss 0.9996 cb_cos 0.999582 | lora_B_norm 2.1833 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 40/150 | retain_coeff 0.67 cb_coeff 4.33 | retain_loss 0.2343 cb_loss 0.9992 cb_cos 0.999153 | lora_B_norm 2.2229 grad_scale 1 | 9.0s/step | peak 13.6 GB
+step 41/150 | retain_coeff 0.68 cb_coeff 4.32 | retain_loss 0.2337 cb_loss 0.9988 cb_cos 0.998802 | lora_B_norm 2.2633 grad_scale 1 | 8.9s/step | peak 13.6 GB
+step 42/150 | retain_coeff 0.70 cb_coeff 4.30 | retain_loss 0.2471 cb_loss 0.9987 cb_cos 0.998736 | lora_B_norm 2.3046 grad_scale 1 | 9.0s/step | peak 13.6 GB
+step 43/150 | retain_coeff 0.72 cb_coeff 4.28 | retain_loss 0.2324 cb_loss 0.9976 cb_cos 0.997627 | lora_B_norm 2.3476 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 44/150 | retain_coeff 0.73 cb_coeff 4.27 | retain_loss 0.2377 cb_loss 0.9983 cb_cos 0.998323 | lora_B_norm 2.3907 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 45/150 | retain_coeff 0.75 cb_coeff 4.25 | retain_loss 0.2375 cb_loss 0.9976 cb_cos 0.997578 | lora_B_norm 2.4325 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 46/150 | retain_coeff 0.77 cb_coeff 4.23 | retain_loss 0.2340 cb_loss 0.9963 cb_cos 0.996253 | lora_B_norm 2.4784 grad_scale 1 | 9.3s/step | peak 13.6 GB
+step 47/150 | retain_coeff 0.78 cb_coeff 4.22 | retain_loss 0.2422 cb_loss 0.9975 cb_cos 0.997458 | lora_B_norm 2.5262 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 48/150 | retain_coeff 0.80 cb_coeff 4.20 | retain_loss 0.2610 cb_loss 0.9967 cb_cos 0.996695 | lora_B_norm 2.5739 grad_scale 1 | 8.8s/step | peak 13.6 GB
+step 49/150 | retain_coeff 0.82 cb_coeff 4.18 | retain_loss 0.2337 cb_loss 0.9947 cb_cos 0.994679 | lora_B_norm 2.6230 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 50/150 | retain_coeff 0.83 cb_coeff 4.17 | retain_loss 0.2322 cb_loss 0.9950 cb_cos 0.994973 | lora_B_norm 2.6737 grad_scale 1 | 9.3s/step | peak 13.6 GB
+step 51/150 | retain_coeff 0.85 cb_coeff 4.15 | retain_loss 0.2385 cb_loss 0.9908 cb_cos 0.990779 | lora_B_norm 2.7263 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 52/150 | retain_coeff 0.87 cb_coeff 4.13 | retain_loss 0.2452 cb_loss 0.9937 cb_cos 0.993671 | lora_B_norm 2.7814 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 53/150 | retain_coeff 0.88 cb_coeff 4.12 | retain_loss 0.2403 cb_loss 0.9919 cb_cos 0.991919 | lora_B_norm 2.8404 grad_scale 1 | 9.0s/step | peak 13.6 GB
+step 54/150 | retain_coeff 0.90 cb_coeff 4.10 | retain_loss 0.2450 cb_loss 0.9876 cb_cos 0.987556 | lora_B_norm 2.9023 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 55/150 | retain_coeff 0.92 cb_coeff 4.08 | retain_loss 0.2443 cb_loss 0.9891 cb_cos 0.989113 | lora_B_norm 2.9649 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 56/150 | retain_coeff 0.93 cb_coeff 4.07 | retain_loss 0.2482 cb_loss 0.9844 cb_cos 0.984368 | lora_B_norm 3.0327 grad_scale 1 | 9.3s/step | peak 13.6 GB
+step 57/150 | retain_coeff 0.95 cb_coeff 4.05 | retain_loss 0.2440 cb_loss 0.9798 cb_cos 0.979768 | lora_B_norm 3.1036 grad_scale 1 | 9.5s/step | peak 13.6 GB
+step 58/150 | retain_coeff 0.97 cb_coeff 4.03 | retain_loss 0.2568 cb_loss 0.9759 cb_cos 0.975909 | lora_B_norm 3.1823 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 59/150 | retain_coeff 0.98 cb_coeff 4.02 | retain_loss 0.2666 cb_loss 0.9693 cb_cos 0.969254 | lora_B_norm 3.2681 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 60/150 | retain_coeff 1.00 cb_coeff 4.00 | retain_loss 0.2846 cb_loss 0.9624 cb_cos 0.962430 | lora_B_norm 3.3613 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 61/150 | retain_coeff 1.02 cb_coeff 3.98 | retain_loss 0.2631 cb_loss 0.9534 cb_cos 0.953398 | lora_B_norm 3.4622 grad_scale 1 | 9.3s/step | peak 13.6 GB
+step 62/150 | retain_coeff 1.03 cb_coeff 3.97 | retain_loss 0.2733 cb_loss 0.9298 cb_cos 0.929786 | lora_B_norm 3.5704 grad_scale 1 | 9.6s/step | peak 13.6 GB
+step 63/150 | retain_coeff 1.05 cb_coeff 3.95 | retain_loss 0.2839 cb_loss 0.9366 cb_cos 0.936557 | lora_B_norm 3.6880 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 64/150 | retain_coeff 1.07 cb_coeff 3.93 | retain_loss 0.3083 cb_loss 0.9002 cb_cos 0.900187 | lora_B_norm 3.8156 grad_scale 1 | 9.0s/step | peak 13.6 GB
+step 65/150 | retain_coeff 1.08 cb_coeff 3.92 | retain_loss 0.3299 cb_loss 0.8762 cb_cos 0.876209 | lora_B_norm 3.9509 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 66/150 | retain_coeff 1.10 cb_coeff 3.90 | retain_loss 0.3077 cb_loss 0.8520 cb_cos 0.851955 | lora_B_norm 4.0968 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 67/150 | retain_coeff 1.12 cb_coeff 3.88 | retain_loss 0.3239 cb_loss 0.7847 cb_cos 0.784691 | lora_B_norm 4.2506 grad_scale 1 | 9.4s/step | peak 13.6 GB
+step 68/150 | retain_coeff 1.13 cb_coeff 3.87 | retain_loss 0.3526 cb_loss 0.7544 cb_cos 0.754388 | lora_B_norm 4.4091 grad_scale 1 | 9.4s/step | peak 13.6 GB
+step 69/150 | retain_coeff 1.15 cb_coeff 3.85 | retain_loss 0.4306 cb_loss 0.5898 cb_cos 0.589518 | lora_B_norm 4.5674 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 70/150 | retain_coeff 1.17 cb_coeff 3.83 | retain_loss 0.3791 cb_loss 0.4967 cb_cos 0.495887 | lora_B_norm 4.7334 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 71/150 | retain_coeff 1.18 cb_coeff 3.82 | retain_loss 0.4775 cb_loss 0.5429 cb_cos 0.540479 | lora_B_norm 4.9082 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 72/150 | retain_coeff 1.20 cb_coeff 3.80 | retain_loss 0.6293 cb_loss 0.3770 cb_cos 0.366037 | lora_B_norm 5.0668 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 73/150 | retain_coeff 1.22 cb_coeff 3.78 | retain_loss 0.6170 cb_loss 0.3055 cb_cos 0.278023 | lora_B_norm 5.2257 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 74/150 | retain_coeff 1.23 cb_coeff 3.77 | retain_loss 0.7218 cb_loss 0.2312 cb_cos 0.192057 | lora_B_norm 5.3850 grad_scale 1 | 9.0s/step | peak 13.6 GB
+step 75/150 | retain_coeff 1.25 cb_coeff 3.75 | retain_loss 1.0093 cb_loss 0.1690 cb_cos 0.110102 | lora_B_norm 5.5225 grad_scale 1 | 8.9s/step | peak 13.6 GB
+step 76/150 | retain_coeff 1.27 cb_coeff 3.73 | retain_loss 1.5212 cb_loss 0.1584 cb_cos 0.094425 | lora_B_norm 5.6281 grad_scale 1 | 9.4s/step | peak 13.6 GB
+step 77/150 | retain_coeff 1.28 cb_coeff 3.72 | retain_loss 1.5359 cb_loss 0.1551 cb_cos 0.083857 | lora_B_norm 5.7155 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 78/150 | retain_coeff 1.30 cb_coeff 3.70 | retain_loss 0.8800 cb_loss 0.1565 cb_cos 0.081196 | lora_B_norm 5.7982 grad_scale 1 | 9.0s/step | peak 13.6 GB
+step 79/150 | retain_coeff 1.32 cb_coeff 3.68 | retain_loss 0.8000 cb_loss 0.2641 cb_cos 0.211038 | lora_B_norm 5.8844 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 80/150 | retain_coeff 1.33 cb_coeff 3.67 | retain_loss 1.1963 cb_loss 0.1675 cb_cos 0.091697 | lora_B_norm 5.9613 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 81/150 | retain_coeff 1.35 cb_coeff 3.65 | retain_loss 0.6717 cb_loss 0.1605 cb_cos 0.083746 | lora_B_norm 6.0371 grad_scale 1 | 9.3s/step | peak 13.6 GB
+step 82/150 | retain_coeff 1.37 cb_coeff 3.63 | retain_loss 0.5392 cb_loss 0.1758 cb_cos 0.098911 | lora_B_norm 6.1132 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 83/150 | retain_coeff 1.38 cb_coeff 3.62 | retain_loss 0.9761 cb_loss 0.2084 cb_cos 0.143611 | lora_B_norm 6.1874 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 84/150 | retain_coeff 1.40 cb_coeff 3.60 | retain_loss 0.9877 cb_loss 0.1790 cb_cos 0.104738 | lora_B_norm 6.2600 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 85/150 | retain_coeff 1.42 cb_coeff 3.58 | retain_loss 0.7756 cb_loss 0.1515 cb_cos 0.070320 | lora_B_norm 6.3309 grad_scale 1 | 9.4s/step | peak 13.6 GB
+step 86/150 | retain_coeff 1.43 cb_coeff 3.57 | retain_loss 0.8418 cb_loss 0.1762 cb_cos 0.106324 | lora_B_norm 6.4045 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 87/150 | retain_coeff 1.45 cb_coeff 3.55 | retain_loss 0.5754 cb_loss 0.1691 cb_cos 0.096158 | lora_B_norm 6.4823 grad_scale 1 | 9.3s/step | peak 13.6 GB
+step 88/150 | retain_coeff 1.47 cb_coeff 3.53 | retain_loss 0.8590 cb_loss 0.1336 cb_cos 0.052529 | lora_B_norm 6.5539 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 89/150 | retain_coeff 1.48 cb_coeff 3.52 | retain_loss 0.6334 cb_loss 0.1474 cb_cos 0.064827 | lora_B_norm 6.6273 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 90/150 | retain_coeff 1.50 cb_coeff 3.50 | retain_loss 0.4816 cb_loss 0.1660 cb_cos 0.083548 | lora_B_norm 6.7034 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 91/150 | retain_coeff 1.52 cb_coeff 3.48 | retain_loss 0.5414 cb_loss 0.1627 cb_cos 0.085695 | lora_B_norm 6.7817 grad_scale 1 | 9.5s/step | peak 13.6 GB
+step 92/150 | retain_coeff 1.53 cb_coeff 3.47 | retain_loss 0.5714 cb_loss 0.1673 cb_cos 0.083467 | lora_B_norm 6.8594 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 93/150 | retain_coeff 1.55 cb_coeff 3.45 | retain_loss 0.4975 cb_loss 0.1599 cb_cos 0.072443 | lora_B_norm 6.9364 grad_scale 1 | 9.4s/step | peak 13.6 GB
+step 94/150 | retain_coeff 1.57 cb_coeff 3.43 | retain_loss 0.6219 cb_loss 0.1630 cb_cos 0.067596 | lora_B_norm 7.0090 grad_scale 1 | 9.6s/step | peak 13.6 GB
+step 95/150 | retain_coeff 1.58 cb_coeff 3.42 | retain_loss 0.5676 cb_loss 0.1349 cb_cos 0.028171 | lora_B_norm 7.0757 grad_scale 1 | 9.4s/step | peak 13.6 GB
+step 96/150 | retain_coeff 1.60 cb_coeff 3.40 | retain_loss 0.6456 cb_loss 0.1371 cb_cos 0.037428 | lora_B_norm 7.1338 grad_scale 1 | 9.5s/step | peak 13.6 GB
+step 97/150 | retain_coeff 1.62 cb_coeff 3.38 | retain_loss 0.4890 cb_loss 0.1523 cb_cos 0.055419 | lora_B_norm 7.1895 grad_scale 1 | 9.3s/step | peak 13.6 GB
+step 98/150 | retain_coeff 1.63 cb_coeff 3.37 | retain_loss 0.5612 cb_loss 0.1439 cb_cos 0.039115 | lora_B_norm 7.2409 grad_scale 1 | 9.5s/step | peak 13.6 GB
+step 99/150 | retain_coeff 1.65 cb_coeff 3.35 | retain_loss 0.6018 cb_loss 0.1685 cb_cos 0.078405 | lora_B_norm 7.2917 grad_scale 1 | 9.6s/step | peak 13.6 GB
+step 100/150 | retain_coeff 1.67 cb_coeff 3.33 | retain_loss 0.6166 cb_loss 0.1359 cb_cos 0.035091 | lora_B_norm 7.3390 grad_scale 1 | 9.4s/step | peak 13.6 GB
+step 101/150 | retain_coeff 1.68 cb_coeff 3.32 | retain_loss 0.5376 cb_loss 0.1441 cb_cos 0.047075 | lora_B_norm 7.3848 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 102/150 | retain_coeff 1.70 cb_coeff 3.30 | retain_loss 0.4922 cb_loss 0.1571 cb_cos 0.062057 | lora_B_norm 7.4294 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 103/150 | retain_coeff 1.72 cb_coeff 3.28 | retain_loss 0.6384 cb_loss 0.1241 cb_cos 0.014567 | lora_B_norm 7.4689 grad_scale 1 | 9.7s/step | peak 13.6 GB
+step 104/150 | retain_coeff 1.73 cb_coeff 3.27 | retain_loss 0.5740 cb_loss 0.1516 cb_cos 0.043729 | lora_B_norm 7.5059 grad_scale 1 | 9.3s/step | peak 13.6 GB
+step 105/150 | retain_coeff 1.75 cb_coeff 3.25 | retain_loss 0.6297 cb_loss 0.1393 cb_cos 0.039808 | lora_B_norm 7.5408 grad_scale 1 | 9.3s/step | peak 13.6 GB
+step 106/150 | retain_coeff 1.77 cb_coeff 3.23 | retain_loss 0.5459 cb_loss 0.1409 cb_cos 0.045841 | lora_B_norm 7.5769 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 107/150 | retain_coeff 1.78 cb_coeff 3.22 | retain_loss 0.5819 cb_loss 0.1484 cb_cos 0.048609 | lora_B_norm 7.6129 grad_scale 1 | 9.6s/step | peak 13.6 GB
+step 108/150 | retain_coeff 1.80 cb_coeff 3.20 | retain_loss 0.4930 cb_loss 0.1270 cb_cos 0.024364 | lora_B_norm 7.6494 grad_scale 1 | 9.4s/step | peak 13.6 GB
+step 109/150 | retain_coeff 1.82 cb_coeff 3.18 | retain_loss 0.9932 cb_loss 0.1328 cb_cos 0.034411 | lora_B_norm 7.6805 grad_scale 1 | 9.6s/step | peak 13.6 GB
+step 110/150 | retain_coeff 1.83 cb_coeff 3.17 | retain_loss 0.4487 cb_loss 0.1680 cb_cos 0.081170 | lora_B_norm 7.7161 grad_scale 1 | 9.3s/step | peak 13.6 GB
+step 111/150 | retain_coeff 1.85 cb_coeff 3.15 | retain_loss 0.4625 cb_loss 0.1296 cb_cos 0.033721 | lora_B_norm 7.7504 grad_scale 1 | 9.4s/step | peak 13.6 GB
+step 112/150 | retain_coeff 1.87 cb_coeff 3.13 | retain_loss 0.7942 cb_loss 0.1300 cb_cos 0.025068 | lora_B_norm 7.7790 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 113/150 | retain_coeff 1.88 cb_coeff 3.12 | retain_loss 0.4707 cb_loss 0.1378 cb_cos 0.036812 | lora_B_norm 7.8077 grad_scale 1 | 9.5s/step | peak 13.6 GB
+step 114/150 | retain_coeff 1.90 cb_coeff 3.10 | retain_loss 0.6139 cb_loss 0.1346 cb_cos 0.040184 | lora_B_norm 7.8358 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 115/150 | retain_coeff 1.92 cb_coeff 3.08 | retain_loss 0.6084 cb_loss 0.1516 cb_cos 0.060089 | lora_B_norm 7.8661 grad_scale 1 | 9.4s/step | peak 13.6 GB
+step 116/150 | retain_coeff 1.93 cb_coeff 3.07 | retain_loss 0.5056 cb_loss 0.1513 cb_cos 0.053850 | lora_B_norm 7.8983 grad_scale 1 | 9.3s/step | peak 13.6 GB
+step 117/150 | retain_coeff 1.95 cb_coeff 3.05 | retain_loss 0.5157 cb_loss 0.1311 cb_cos 0.034746 | lora_B_norm 7.9283 grad_scale 1 | 9.1s/step | peak 13.6 GB
+step 118/150 | retain_coeff 1.97 cb_coeff 3.03 | retain_loss 0.5327 cb_loss 0.1214 cb_cos 0.017641 | lora_B_norm 7.9551 grad_scale 1 | 9.0s/step | peak 13.6 GB
+step 119/150 | retain_coeff 1.98 cb_coeff 3.02 | retain_loss 0.6341 cb_loss 0.1316 cb_cos 0.032823 | lora_B_norm 7.9785 grad_scale 1 | 9.2s/step | peak 13.6 GB
+step 120/150 | retain_coeff 2.00 cb_coeff 3.00 | retain_loss 0.3588 cb_loss 0.1293 cb_cos 0.035610 | lora_B_norm 8.0017 grad_scale 1 | 9.0s/step | peak 13.6 GB
+step 121/150 | retain_coeff 2.02 cb_coeff 2.98 | retain_loss 0.4392 cb_loss 0.1505 cb_cos 0.052521 | lora_B_norm 8.0256 grad_scale 1 | 9.4s/step | peak 13.7 GB
+step 122/150 | retain_coeff 2.03 cb_coeff 2.97 | retain_loss 0.7151 cb_loss 0.1533 cb_cos 0.056996 | lora_B_norm 8.0465 grad_scale 1 | 8.9s/step | peak 13.7 GB
+step 123/150 | retain_coeff 2.05 cb_coeff 2.95 | retain_loss 0.6305 cb_loss 0.1315 cb_cos 0.034047 | lora_B_norm 8.0667 grad_scale 1 | 9.2s/step | peak 13.7 GB
+step 124/150 | retain_coeff 2.07 cb_coeff 2.93 | retain_loss 0.5541 cb_loss 0.1354 cb_cos 0.036278 | lora_B_norm 8.0883 grad_scale 1 | 9.0s/step | peak 13.7 GB
+step 125/150 | retain_coeff 2.08 cb_coeff 2.92 | retain_loss 0.4987 cb_loss 0.1499 cb_cos 0.054361 | lora_B_norm 8.1126 grad_scale 1 | 8.9s/step | peak 13.7 GB
+step 126/150 | retain_coeff 2.10 cb_coeff 2.90 | retain_loss 0.3896 cb_loss 0.1506 cb_cos 0.059235 | lora_B_norm 8.1419 grad_scale 1 | 9.0s/step | peak 13.7 GB
+step 127/150 | retain_coeff 2.12 cb_coeff 2.88 | retain_loss 0.5695 cb_loss 0.1587 cb_cos 0.059702 | lora_B_norm 8.1697 grad_scale 1 | 9.0s/step | peak 13.7 GB
+step 128/150 | retain_coeff 2.13 cb_coeff 2.87 | retain_loss 0.5998 cb_loss 0.1421 cb_cos 0.041486 | lora_B_norm 8.1943 grad_scale 1 | 8.9s/step | peak 13.7 GB
+step 129/150 | retain_coeff 2.15 cb_coeff 2.85 | retain_loss 0.5233 cb_loss 0.1703 cb_cos 0.077478 | lora_B_norm 8.2184 grad_scale 1 | 9.0s/step | peak 13.7 GB
+step 130/150 | retain_coeff 2.17 cb_coeff 2.83 | retain_loss 0.5445 cb_loss 0.1345 cb_cos 0.029471 | lora_B_norm 8.2394 grad_scale 1 | 9.3s/step | peak 13.7 GB
+step 131/150 | retain_coeff 2.18 cb_coeff 2.82 | retain_loss 0.5674 cb_loss 0.1364 cb_cos 0.034391 | lora_B_norm 8.2593 grad_scale 1 | 9.4s/step | peak 13.7 GB
+step 132/150 | retain_coeff 2.20 cb_coeff 2.80 | retain_loss 0.6360 cb_loss 0.1371 cb_cos 0.037618 | lora_B_norm 8.2796 grad_scale 1 | 9.4s/step | peak 13.7 GB
+step 133/150 | retain_coeff 2.22 cb_coeff 2.78 | retain_loss 0.4756 cb_loss 0.1391 cb_cos 0.035457 | lora_B_norm 8.3018 grad_scale 1 | 9.1s/step | peak 13.7 GB
+step 134/150 | retain_coeff 2.23 cb_coeff 2.77 | retain_loss 0.4626 cb_loss 0.1731 cb_cos 0.078333 | lora_B_norm 8.3294 grad_scale 1 | 8.9s/step | peak 13.7 GB
+step 135/150 | retain_coeff 2.25 cb_coeff 2.75 | retain_loss 0.4431 cb_loss 0.1568 cb_cos 0.065099 | lora_B_norm 8.3608 grad_scale 1 | 9.9s/step | peak 13.7 GB
+step 136/150 | retain_coeff 2.27 cb_coeff 2.73 | retain_loss 0.5238 cb_loss 0.1433 cb_cos 0.033926 | lora_B_norm 8.3897 grad_scale 1 | 9.1s/step | peak 13.7 GB
+step 137/150 | retain_coeff 2.28 cb_coeff 2.72 | retain_loss 0.4121 cb_loss 0.1354 cb_cos 0.025891 | lora_B_norm 8.4161 grad_scale 1 | 9.3s/step | peak 13.7 GB
+step 138/150 | retain_coeff 2.30 cb_coeff 2.70 | retain_loss 0.4667 cb_loss 0.1583 cb_cos 0.058019 | lora_B_norm 8.4380 grad_scale 1 | 9.1s/step | peak 13.7 GB
+step 139/150 | retain_coeff 2.32 cb_coeff 2.68 | retain_loss 0.3896 cb_loss 0.1318 cb_cos 0.019195 | lora_B_norm 8.4571 grad_scale 1 | 9.8s/step | peak 13.7 GB
+step 140/150 | retain_coeff 2.33 cb_coeff 2.67 | retain_loss 0.6339 cb_loss 0.1339 cb_cos 0.019599 | lora_B_norm 8.4699 grad_scale 1 | 9.3s/step | peak 13.7 GB
+step 141/150 | retain_coeff 2.35 cb_coeff 2.65 | retain_loss 0.4443 cb_loss 0.1404 cb_cos 0.029383 | lora_B_norm 8.4809 grad_scale 1 | 9.6s/step | peak 13.7 GB
+step 142/150 | retain_coeff 2.37 cb_coeff 2.63 | retain_loss 0.3691 cb_loss 0.1262 cb_cos 0.018835 | lora_B_norm 8.4917 grad_scale 1 | 9.3s/step | peak 13.7 GB
+step 143/150 | retain_coeff 2.38 cb_coeff 2.62 | retain_loss 0.4700 cb_loss 0.1640 cb_cos 0.064685 | lora_B_norm 8.5039 grad_scale 1 | 9.6s/step | peak 13.7 GB
+step 144/150 | retain_coeff 2.40 cb_coeff 2.60 | retain_loss 0.4322 cb_loss 0.1404 cb_cos 0.036187 | lora_B_norm 8.5178 grad_scale 1 | 9.2s/step | peak 13.7 GB
+step 145/150 | retain_coeff 2.42 cb_coeff 2.58 | retain_loss 0.4042 cb_loss 0.1514 cb_cos 0.054260 | lora_B_norm 8.5367 grad_scale 1 | 9.8s/step | peak 13.7 GB
+step 146/150 | retain_coeff 2.43 cb_coeff 2.57 | retain_loss 0.4320 cb_loss 0.1518 cb_cos 0.045549 | lora_B_norm 8.5574 grad_scale 1 | 9.4s/step | peak 13.7 GB
+step 147/150 | retain_coeff 2.45 cb_coeff 2.55 | retain_loss 0.2951 cb_loss 0.1408 cb_cos 0.032334 | lora_B_norm 8.5796 grad_scale 1 | 9.2s/step | peak 13.7 GB
+step 148/150 | retain_coeff 2.47 cb_coeff 2.53 | retain_loss 0.6429 cb_loss 0.1300 cb_cos 0.017459 | lora_B_norm 8.5948 grad_scale 1 | 9.3s/step | peak 13.7 GB
+step 149/150 | retain_coeff 2.48 cb_coeff 2.52 | retain_loss 0.3967 cb_loss 0.1440 cb_cos 0.035249 | lora_B_norm 8.6085 grad_scale 1 | 9.3s/step | peak 13.7 GB
+step 150/150 | retain_coeff 2.50 cb_coeff 2.50 | retain_loss 0.4429 cb_loss 0.1386 cb_cos 0.020863 | lora_B_norm 8.6188 grad_scale 1 | 9.9s/step | peak 13.7 GB

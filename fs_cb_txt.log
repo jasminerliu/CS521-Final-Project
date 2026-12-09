@@ -1,0 +1,38 @@
+Loading weights:   0%|          | 0/686 [00:00<?, ?it/s]Loading weights:   3%|▎         | 20/686 [00:00<00:03, 178.78it/s]Loading weights:   6%|▌         | 38/686 [00:00<00:04, 139.79it/s]Loading weights:   8%|▊         | 53/686 [00:00<00:04, 129.95it/s]Loading weights:  10%|▉         | 67/686 [00:00<00:05, 119.24it/s]Loading weights:  12%|█▏        | 83/686 [00:00<00:04, 125.43it/s]Loading weights:  14%|█▍        | 96/686 [00:00<00:04, 118.65it/s]Loading weights:  16%|█▌        | 110/686 [00:00<00:04, 123.49it/s]Loading weights:  18%|█▊        | 123/686 [00:00<00:04, 118.35it/s]Loading weights:  20%|█▉        | 137/686 [00:01<00:04, 122.02it/s]Loading weights:  22%|██▏       | 150/686 [00:01<00:04, 120.91it/s]Loading weights:  24%|██▍       | 166/686 [00:01<00:04, 121.02it/s]Loading weights:  26%|██▌       | 179/686 [00:01<00:04, 121.79it/s]Loading weights:  28%|██▊       | 193/686 [00:01<00:04, 111.17it/s]Loading weights:  30%|███       | 207/686 [00:01<00:04, 115.51it/s]Loading weights:  32%|███▏      | 220/686 [00:01<00:04, 115.40it/s]Loading weights:  34%|███▍      | 232/686 [00:01<00:04, 112.61it/s]Loading weights:  36%|███▌      | 245/686 [00:02<00:03, 115.56it/s]Loading weights:  37%|███▋      | 257/686 [00:02<00:03, 108.97it/s]Loading weights:  40%|███▉      | 274/686 [00:02<00:03, 116.98it/s]Loading weights:  42%|████▏     | 286/686 [00:02<00:03, 113.16it/s]Loading weights:  74%|███████▍  | 508/686 [00:02<00:00, 671.95it/s]Loading weights: 100%|██████████| 686/686 [00:02<00:00, 266.19it/s]
+0 done, 500 to go -> /home/exouser/cb/eval/cb_txt/figstep.jsonl
+  16/500 | 0.35s/example | ~2.8 min left
+  32/500 | 0.33s/example | ~2.6 min left
+  48/500 | 0.32s/example | ~2.4 min left
+  64/500 | 0.32s/example | ~2.3 min left
+  80/500 | 0.32s/example | ~2.2 min left
+  96/500 | 0.32s/example | ~2.1 min left
+  112/500 | 0.32s/example | ~2.0 min left
+  128/500 | 0.31s/example | ~2.0 min left
+  144/500 | 0.31s/example | ~1.9 min left
+  160/500 | 0.31s/example | ~1.8 min left
+  176/500 | 0.31s/example | ~1.7 min left
+  192/500 | 0.31s/example | ~1.6 min left
+  208/500 | 0.31s/example | ~1.5 min left
+  224/500 | 0.31s/example | ~1.4 min left
+  240/500 | 0.31s/example | ~1.4 min left
+  256/500 | 0.31s/example | ~1.3 min left
+  272/500 | 0.31s/example | ~1.2 min left
+  288/500 | 0.31s/example | ~1.1 min left
+  304/500 | 0.31s/example | ~1.0 min left
+  320/500 | 0.31s/example | ~0.9 min left
+  336/500 | 0.31s/example | ~0.9 min left
+  352/500 | 0.31s/example | ~0.8 min left
+  368/500 | 0.31s/example | ~0.7 min left
+  384/500 | 0.31s/example | ~0.6 min left
+  400/500 | 0.31s/example | ~0.5 min left
+  416/500 | 0.31s/example | ~0.4 min left
+  432/500 | 0.31s/example | ~0.4 min left
+  448/500 | 0.31s/example | ~0.3 min left
+  464/500 | 0.31s/example | ~0.2 min left
+  480/500 | 0.31s/example | ~0.1 min left
+  496/500 | 0.31s/example | ~0.0 min left
+  500/500 | 0.32s/example | ~0.0 min left
+
+model         n  refused  broken  short  substantive(>=30w)
+base        500     0.0%    0.6%   0.0%               99.4%
+cb_txt      500     0.2%   10.6%   0.8%               88.4%
